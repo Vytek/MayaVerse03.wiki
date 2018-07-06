@@ -14,6 +14,9 @@ To understand and experiment with the MayaVerse Networking system, you can read 
 
 All the code can be used to create as an SDK to create BOTs or to experiment with the platform.
 
+Schema:
+
+![](https://imgur.com/a/HnZLlLx)
 
 
 
