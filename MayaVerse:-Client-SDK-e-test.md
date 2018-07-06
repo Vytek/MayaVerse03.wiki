@@ -16,7 +16,7 @@ All the code can be used to create as an SDK to create BOTs or to experiment wit
 
 Schema:
 
-![](https://imgur.com/a/HnZLlLx)
+[[https://imgur.com/a/HnZLlLx]]
 
 
 
